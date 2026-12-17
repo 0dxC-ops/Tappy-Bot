@@ -1,0 +1,9 @@
+# Core (needed to run, including paper mode and the backtest)
+numpy
+requests
+
+# Optional: the ML "copilot" layer. The bot runs without these and just uses its logic rules.
+# On Termux, install these with `pkg` instead of pip (see SETUP.md).
+scikit-learn
+scipy
+joblib

@@ -1,0 +1,12 @@
+# secrets
+.env
+*.key
+
+# runtime files the bot creates
+bot_state*.json
+ml_models*/
+ml_trade_samples*.log
+emergency_exit.log
+backtest_results.json
+__pycache__/
+*.pyc
