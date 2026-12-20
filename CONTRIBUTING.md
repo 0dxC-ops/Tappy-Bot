@@ -56,6 +56,7 @@ Typos, unclear steps, and missing setup instructions (especially for Termux, Win
 - **Keep secrets out of the code.** Use environment variables or a local config file that is not committed.
 - **Comment anything non-obvious**, especially around trading logic.
 - **Check other platforms** if you can. If your change might behave differently on Termux, Windows, or Mac, mention it in your pull request.
+- **Check licenses before adding code or packages.** Don't copy code from other projects unless its license is compatible with GPL v3, and tell me about any new dependency so its license can be checked.
  
 ## Pull request checklist
  
