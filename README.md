@@ -96,3 +96,11 @@ All settings are in the control panel at the top of `bot.py`.
 - A mean-reversion bot can keep buying into a market that just keeps falling.
 - Paper mode uses the real order book to size trades but cannot know exactly how Kraken would
   have filled them.
+
+## Dependencies and licenses
+
+This project is licensed under GPL v3 (see LICENSE). The bot uses these third-party Python packages. They are not included in this repo. They are installed separately with `pip` or `pkg`, and each keeps its own license:
+
+- numpy (BSD-3-Clause)
+- requests (Apache 2.0)
+- scikit-learn, scipy, joblib (BSD-3-Clause), optional, for the ML layer
