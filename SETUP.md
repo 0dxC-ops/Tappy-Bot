@@ -89,7 +89,7 @@ caffeinate -i python bot.py
 **Live-mode keys on macOS.** Use a `.env` file, the same as on Linux:
 
 ```
-cp env.example .env
+cp .env.example .env
 nano .env
 chmod 600 .env
 python bot.py --live
@@ -137,7 +137,7 @@ python bot.py
 every command you type (including pasted keys) in a history file.
 
 ```powershell
-Copy-Item env.example .env
+Copy-Item .env.example .env
 notepad .env
 icacls .env /inheritance:r /grant:r "${env:USERNAME}:(R,W)"
 ```
@@ -156,7 +156,7 @@ your command history.)
 
 1. Create the key in a **web browser** on Kraken (key creation isn't available in the app).
 2. Permissions: **Create & modify orders** only. Leave **withdraw** off.
-3. Put the key and secret in `.env` (copy from `env.example`), then `chmod 600 .env`.
+3. Put the key and secret in `.env` (copy from `.env.example`), then `chmod 600 .env`.
    Don't keep them in a loose text file or in `bot.py`.
 4. If you ever think a key was exposed, delete it on Kraken and create a new one.
 
