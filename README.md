@@ -18,7 +18,7 @@ small files next to the script and that's it.
   trade. It sends no orders and does not even read your API keys.
 - **Real trading needs `--live`**, and asks you to type `LIVE` to confirm.
 - **API keys are never stored in the script.** They come from environment variables or a
-  private `.env` file (see `env.example`).
+  private `.env` file (see `.env.example`).
 - **A safer ML failure.** If the trained ML model errors while checking a buy, that buy is
   blocked instead of quietly approved. After 5 errors in a row the ML layer switches itself
   off with a loud warning and the bot carries on with its logic rules only.
@@ -47,7 +47,7 @@ Install steps for Termux, Debian, macOS and Windows (PowerShell) are in **SETUP.
 1. Make sure you've watched paper mode for a few days and understand what it does.
 2. **Create a fresh Kraken API key** in a browser. Give it only the **"Create & modify
    orders"** permission. Leave **withdraw** and everything else off.
-3. Copy `env.example` to `.env`, fill in the key and secret, then run `chmod 600 .env`.
+3. Copy `.env.example` to `.env`, fill in the key and secret, then run `chmod 600 .env`.
 4. Check the settings at the top of `bot.py` (see "Settings that matter" below).
 5. Start small: `python bot.py --live`, type `LIVE` when asked.
    (`--yes` skips the question, for restarts on a phone you aren't watching.)
@@ -83,7 +83,7 @@ All settings are in the control panel at the top of `bot.py`.
 
 - `bot.py`: the bot.
 - `SETUP.md`: Termux and Debian installation.
-- `env.example`: template for your keys (copy to `.env`, which is git-ignored).
+- `.env.example`: template for your keys (copy to `.env`, which is git-ignored).
 - `.gitlab-ci.yml`: GitLab secret and code scanning.
 - Created at runtime: `bot_state.json` (live) or `bot_state_paper.json` (paper), `ml_models/`
   or `ml_models_paper/`, and a few `.log` files. Paper and live never share state.
