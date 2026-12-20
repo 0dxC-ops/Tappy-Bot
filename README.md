@@ -1,4 +1,4 @@
-# Tappy Bird: a depth-aware crypto trading bot (fork)
+# Tappy Bot: a depth-aware crypto trading bot (fork)
 
 A small Python bot for Kraken. It watches the order book depth, recent candles and a few
 simple indicators, buys near tracked average lows, sells near tracked average highs, and
